@@ -1,37 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+NXApp - Next.js Part I
 
-## Getting Started
+Ce projet est un exemple de développement Full Stack utilisant Next.js. Il couvre les bases du projet, le routage, le partage de données parent-enfant et les appels API.
 
-First, run the development server:
+Objectifs du projet
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Installer et configurer un projet Next.js.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Comprendre la structure du projet et les fichiers clés.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Créer une barre de navigation et gérer le routage.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Partager des données entre composants parent et enfant.
 
-## Learn More
+Faire des appels à une API externe et afficher les résultats.
 
-To learn more about Next.js, take a look at the following resources:
+Étapes principales
+1. Configuration du projet
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Installer Node.js et vérifier la version.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Créer un projet Next.js avec npx create-next-app.
 
-## Deploy on Vercel
+Lancer le serveur de développement pour tester le projet.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Créer un fichier CSS global pour les styles applicables à toutes les pages.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# lab3_Next.js
+2. Structure du projet
+
+Le dossier src/app contient toutes les pages et composants.
+
+Chaque page principale est représentée par un fichier page.tsx.
+
+Les composants comme Header, Child et Products sont importés dans les pages.
+
+Les fichiers globals.css ou page.tsx permettent de gérer le style et le contenu de chaque page.
+
+3. Routage des pages
+
+Créer un composant Header pour la barre de navigation.
+
+Ajouter des liens vers les pages Home, Login et Contact.
+
+Ajouter des boutons dans la page d’accueil pour naviguer vers Login ou Contact en utilisant le routeur côté client.
+
+4. Paramètres de route
+
+Créer des routes dynamiques pour accéder à une page avec un ID (ex : /contact/123).
+
+Afficher l’ID dans la page Contact pour chaque route dynamique.
+
+5. Partage de données Parent → Enfant
+
+Créer un composant enfant (Child) pour afficher des données reçues du parent.
+
+Le parent transmet un tableau de valeurs au composant enfant.
+
+L’enfant affiche la liste de manière dynamique.
+
+6. Appels API
+
+Créer un composant Products pour récupérer des données depuis une API externe.
+
+Afficher le titre et la description du produit dans le composant.
+
+Intégrer le composant Products dans la page d’accueil.
